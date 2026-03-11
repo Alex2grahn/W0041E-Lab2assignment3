@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://0ll2l8a831m"]
+
+[ext_resource type="Script" uid="uid://v2tmmksm03id" path="res://Scripts/A3/Part1CommandGrid.cs" id="1_kt58c"]
+
+[node name="Part1CommandGrid" type="Control" unique_id=367367393]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_kt58c")
+
+[node name="Layout" type="VBoxContainer" parent="." unique_id=641532432]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="Layout" unique_id=1274523809]
+layout_mode = 2
+text = "Command Pattern Grid"
+
+[node name="Grid" type="GridContainer" parent="Layout" unique_id=2038041090]
+layout_mode = 2
+
+[node name="UndoButton" type="Button" parent="Layout" unique_id=2123917985]
+layout_mode = 2
+text = "Undo"

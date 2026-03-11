@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ph50ah7j8em1"]
+
+[ext_resource type="Script" uid="uid://8ke17we7glot" path="res://Scripts/A3/Part2BuilderUI.cs" id="1_kakky"]
+
+[node name="Part2_BuilderMenu" type="Control" unique_id=1321236763]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_kakky")
+
+[node name="Layout" type="VBoxContainer" parent="." unique_id=1647002091]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="Layout" unique_id=1881615519]
+layout_mode = 2
+text = "Builder Pattern Demo"
+
+[node name="BuildButton" type="Button" parent="Layout" unique_id=2015643062]
+layout_mode = 2
+text = "Build Item"
+
+[node name="ResultLabel" type="Label" parent="Layout" unique_id=157040285]
+layout_mode = 2
+text = "Item will appear here"
